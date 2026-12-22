@@ -15,10 +15,10 @@ export const site = {
   openingText: 'Opening soon',
 
   // WhatsApp number with country code, digits only. Example: '919876543210'
-  whatsappNumber: '',
+  whatsappNumber: '919567804547',
 
   // Phone number as you want people to see it. Example: '+91 98765 43210'
-  phoneDisplay: '',
+  phoneDisplay: '+91 95678 04547',
 
   email: 'banasurafoothills@gmail.com',
 
