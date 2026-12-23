@@ -158,7 +158,7 @@ export default function App() {
             <p className="eyebrow">The farm</p>
             <h2>Coffee, a pond and the mountain, all on one piece of land</h2>
             <p className="intro">
-              Banasura Foothills sits in Pulinjal, a quiet green corner of Wayanad close to Banasura Sagar Dam. It is a family-run coffee farm stay: real farm land, home-style hospitality and the kind of silence you only find in the hills.
+              Banasura Foothills sits in Pulinjal, a quiet green corner of Wayanad close to Banasura Sagar Dam. It is a family-run homestay and coffee farm stay in Wayanad: real farm land, home-style hospitality and the kind of silence you only find in the hills.
             </p>
             <div className="cards">
               {highlights.map((h) => (
